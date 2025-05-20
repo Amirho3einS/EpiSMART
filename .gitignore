@@ -1,0 +1,12 @@
+*
+
+!*.py
+!*.bash
+!.gitignore
+!.flake8
+!.pre-commit-config.yaml
+!pyproject.toml
+!requirements.txt
+!README.md
+!LICENSE
+!*/
