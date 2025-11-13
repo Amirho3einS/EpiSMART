@@ -153,6 +153,13 @@ This script outputs a `.csv` file with the following mean and std of the followi
 - Update Cost
 
 ---
+🔌 Power Measurement
+
+To check the power measurement setup and scripts used in our experiments, please refer to the following repository:
+
+🔗 [repo](https://github.com/FrancescoPoluzzi/SpresenseEEGfeeder)
+
+---
 
 ## 📬 Contact
 
@@ -165,13 +172,12 @@ For questions or support, contact: [amirhossein.shahbazinia@epfl.ch](mailto:amir
 If you use this code or data processing pipeline in your research, please cite the following paper:
 
 ```bibtex
-@inproceedings{amirhossein2025epismart,
+@article{amirhossein2025epismart,
   title     = {Personalization on a Budget: Minimally-Labeled Continual Learning for Resource-Efficient Seizure Detection},
-  author    = {Amirhossein Shahbazinia and Others},
-  booktitle = {Proceedings of [Conference Name], 2025},
+  author    = {Shahbazinia, Amirhossein and Others},
+  journal   = {arXiv preprint arXiv:2509.13974},
   year      = {2025},
-  note      = {To appear},
-  url       = {https://link.to.paper}
+  url       = {https://arxiv.org/abs/2509.13974}
 }
 ```
 
